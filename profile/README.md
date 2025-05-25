@@ -26,9 +26,9 @@ A powerful video player, supports various protocols and cloud disks, automatic g
 
 [![Static Badge](https://img.shields.io/badge/Windows_x86_64_exe-0.0.8_beta-blue?style=flat)](https://file.medianex.app/release/0.0.8-beta/medianex-0.0.8-beta-windows-setup-x86_64.exe)
 
-[![Static Badge](https://img.shields.io/badge/Debian_x86_64_deb-0.0.8_beta-blue?style=flat&logo=debian)](https://file.medianex.app/release/0.0.8-beta/medianex-0.0.8-beta-linux-x86-64.deb)
+[![Static Badge](https://img.shields.io/badge/Debian_x86_64_deb-0.0.8_beta-blue?style=flat&logo=debian)](https://file.medianex.app/release/0.0.8-beta/medianex-0.0.8-beta-linux-x86_64.deb)
 
-[![Static Badge](https://img.shields.io/badge/ArchLinux_x86_64_zst-0.0.8_beta-blue?style=flat&logo=archlinux)](https://file.medianex.app/release/0.0.8-beta/medianex-0.0.8-beta-linux-x86_64.pkg.tar.zst)
+<!-- [![Static Badge](https://img.shields.io/badge/ArchLinux_x86_64_zst-0.0.8_beta-blue?style=flat&logo=archlinux)](https://file.medianex.app/release/0.0.8-beta/medianex-0.0.8-beta-linux-x86_64.pkg.tar.zst) -->
 
 ![Static Badge](https://img.shields.io/badge/IOS-Coming_Soon-green?style=flat)
 
